@@ -1,0 +1,19 @@
+{
+  "total_words": 57,
+  "divine_words": 30,
+  "prime_words": 6,
+  "categories": {
+    "ancient": 57
+  },
+  "patterns": {
+    "prime": 6,
+    "composite": 51
+  },
+  "gematria_min": 19,
+  "gematria_max": 913,
+  "alphabet_size": 22,
+  "language": "Biblical Hebrew",
+  "script": "Paleo-Hebrew / Square Hebrew (Ktav Ashuri)",
+  "era": "1200-200 BCE",
+  "family": "Semitic"
+}
